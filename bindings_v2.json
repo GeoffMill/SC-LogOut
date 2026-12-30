@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get Asset",
+      "activityId": "GetRobotAsset_2",
+      "resource": "asset",
+      "key": "Act-OSvC.OSvCURL",
+      "id": "assetAct-OSvC.OSvCURLAct-OSvCFalseOSvCURLFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "Act-OSvC",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "OSvCURL",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}
